@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Sayın Logic">
+  <meta name="application-name" content="Sayın Logic">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="theme-color" content="#f2efe6">
+  <meta name="color-scheme" content="light">
+  <meta name="author" content="Taha Enes Sayın">
+  <meta name="google-site-verification" content="bIqC_GJELbitLcLP245kFX8jbjKo-AvOoy05NojWMvo">
+  <meta name="keywords" content="CYBERSPINE, OvO Classic, tarayıcı oyunu, 2 kişilik oyun, ücretsiz web oyunu, Sayın Logic, Taha Enes Sayın, GlucoSync">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="description" content="Sayın Logic: Taha Enes Sayın'ın oyun ve teknoloji projeleri. CYBERSPINE, OvO Classic ve GlucoSync.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Sayın Logic">
+  <meta property="og:title" content="Sayın Logic | Yazılım ve Oyunlar">
+  <meta property="og:description" content="CYBERSPINE arenası ve öğretici moduyla OvO Classic, tarayıcıda.">
+  <meta property="og:image" content="og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sayın Logic oyun atölyesi: CYBERSPINE ve OvO Classic">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sayın Logic | Yazılım ve Oyunlar">
+  <meta name="twitter:description" content="CYBERSPINE arenası ve öğretici moduyla OvO Classic, tarayıcıda.">
+  <meta name="twitter:image" content="og-image.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <title>Sayın Logic | Yazılım ve Oyunlar</title>
+  <link rel="preload" as="image" href="video/cyberspine-poster.jpg">
+  <link rel="stylesheet" href="style.css?v=studio-20261214-5">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "#taha-enes-sayin",
+        "name": "Taha Enes Sayın",
+        "jobTitle": "Oyun geliştirici",
+        "sameAs": ["https://www.instagram.com/tahaenes_1/"]
+      },
+      {
+        "@type": "WebSite",
+        "name": "Sayın Logic",
+        "alternateName": "Sayın Logic",
+        "inLanguage": "tr-TR",
+        "author": { "@id": "#taha-enes-sayin" }
+      },
+      {
+        "@type": "ItemList",
+        "name": "Oyunlar",
+        "itemListElement": [
+          {
+            "@type": "VideoGame",
+            "name": "CYBERSPINE",
+            "applicationCategory": "Game",
+            "operatingSystem": "Web tarayıcısı",
+            "author": { "@id": "#taha-enes-sayin" }
+          },
+          {
+            "@type": "VideoGame",
+            "name": "OvO Classic",
+            "applicationCategory": "Game",
+            "operatingSystem": "Web tarayıcısı",
+            "author": { "@id": "#taha-enes-sayin" }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#games">İçeriğe geç</a>
+  <noscript><p class="noscript-note">Oyunlar için JavaScript gerekli; sayfa içeriği JavaScript olmadan da okunabilir.</p></noscript>
+  <main id="siteLanding" class="site-shell">
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-copy"><strong>SAYIN LOGIC</strong><small>YAZILIM STÜDYOSU</small></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Ana menü">
+        <a href="#games">Oyunlar</a>
+        <a href="#videolar">Kayıtlar</a>
+        <a href="#projects">Tıbbi Yazılım</a>
+        <a href="#devlog">Günlük</a>
+        <a href="#about">Hakkında</a>
+      </nav>
+      <div class="header-right">
+        <button class="header-play" id="headerPlay" type="button">Oyna</button>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Menüyü aç">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <div class="eyebrow"><span>Bağımsız oyun geliştirici</span><span class="eyebrow-sep" aria-hidden="true">/</span><span>Taha Enes Sayın</span></div>
+        <h1>Sayın Logic<br><em>gururla sunar</em></h1>
+        <p class="hero-lead"><strong>CYBERSPINE</strong> refleks isteyen bir arena; <strong>OvO Classic</strong> ise sabırla geçilen bir parkur. İkisi de tarayıcıda açılıyor, kurulum istemiyor.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#games">Oyunlara bak</a>
+          <button class="ghost-button" id="playDuoHero" type="button">İki kişilik dene</button>
+          <a class="text-button" href="#about">Ben kimim?</a>
+        </div>
+        <dl class="hero-meta">
+          <div><dt>Platform</dt><dd>Tarayıcı</dd></div>
+          <div><dt>Ücret</dt><dd>Ücretsiz</dd></div>
+          <div><dt>Son kayıt</dt><dd>Aralık 2026</dd></div>
+        </dl>
+      </div>
+
+      <figure class="hero-art">
+        <div class="art-topline">
+          <span>ÇALIŞMA KAYDI</span>
+          <span>CYBERSPINE</span>
+        </div>
+        <div class="art-screen">
+          <video class="showcase-video" src="video/cyberspine-oynanis.webm" poster="video/cyberspine-poster.jpg" autoplay muted loop playsinline aria-label="CYBERSPINE oyun içi görüntüsü"></video>
+          <span class="art-play" aria-hidden="true"></span>
+          <span class="art-stamp">ARENA</span>
+        </div>
+        <figcaption>
+          <div><strong>Hayatta kalma turu</strong><span>Botlar, mayınlar ve Cyber Boss</span></div>
+          <button class="art-link" id="playHeroCard" type="button">Arenaya gir</button>
+        </figcaption>
+        <span class="art-tab" aria-hidden="true">ÖNİZLEME</span>
+      </figure>
+    </section>
+
+    <section class="content-section games-section" id="games">
+      <div class="section-head">
+        <span class="section-kicker">Oyunlar</span>
+        <div class="section-title">
+          <h2>Arena ve parkur</h2>
+          <p>Biri hız, diğeri zamanlama istiyor. İkisi de aynı sayfada açılıyor.</p>
+        </div>
+      </div>
+
+      <div class="game-list">
+        <article class="game-card cyber-card">
+          <div class="game-visual">
+            <video src="video/cyberspine-oynanis.webm" poster="video/cyberspine-poster.jpg" muted loop playsinline preload="metadata" aria-label="CYBERSPINE oynanış önizlemesi"></video>
+            <span class="visual-label">HAYATTA KALMA ARENASI</span>
+          </div>
+          <div class="game-info">
+            <div class="game-title-row"><h3>CYBERSPINE</h3><span class="game-state">OYNANABİLİR</span></div>
+            <p class="game-desc">Botların, mayınların ve Cyber Boss'un arasında kal. Yem topla, uzadıkça zorlaş; tek başına ya da aynı klavyede arkadaşınla oyna.</p>
+            <div class="game-tags"><span>Python'dan web'e</span><span>Tek oyuncu</span><span>İki oyuncu</span></div>
+            <div class="game-actions">
+              <button class="primary-button game-launch" id="playCyber" type="button">Tek başına oyna</button>
+              <button class="outline-button game-launch" id="playLiveDuo" type="button">İki kişilik başlat</button>
+            </div>
+            <p class="game-footnote">Klavye: WASD veya ok tuşları / Dash: Space ya da Shift</p>
+          </div>
+        </article>
+
+        <article class="game-card ovo-card">
+          <div class="game-visual">
+            <img src="video/ovo-poster.jpg" alt="OvO Classic parkur oyunundan bir sahne" loading="lazy" decoding="async">
+            <span class="visual-label visual-label-accent">ÖĞRETİCİ MOD</span>
+          </div>
+          <div class="game-info">
+            <div class="game-title-row"><h3>OvO Classic</h3><span class="game-state">OYNANABİLİR</span></div>
+            <p class="game-desc">Kısa bölümlerden oluşan, hatayı affetmeyen bir parkur. İlk kez oynayacaksan rehberi aç: yürüme, zıplama ve eğilme kısa bir turda anlatılıyor.</p>
+            <div class="game-tags"><span>Scratch projesi</span><span>Platform</span><span>Öğretici</span></div>
+            <div class="game-actions">
+              <button class="primary-button game-launch ovo-launch" id="playOvo" type="button">OvO'yu oyna</button>
+              <button class="outline-button game-launch" id="playOvoTutorial" type="button">Öğreticiyle başla</button>
+            </div>
+            <div class="ovo-callout">
+              <div><strong>Rehber ilk açılışta kendiliğinden gelir.</strong><p>Hareketler sırayla gösterilir, sonra pratik kartıyla oyunun içinde denersin. Dilediğin zaman üst çubuktan yeniden açabilirsin.</p></div>
+            </div>
+            <p class="game-footnote">Yön tuşları veya sol alttaki joystick / Zıplamak için yukarı, eğilmek için aşağı</p>
+          </div>
+        </article>
+      </div>
+
+      <aside class="runs-panel" aria-labelledby="runsTitle">
+        <div class="runs-head"><h3 id="runsTitle">Son turlar</h3><span>Yalnızca bu tarayıcıda saklanır</span></div>
+        <ol class="runs-list" id="runsList"></ol>
+      </aside>
+    </section>
+
+    <section class="content-section video-section" id="videolar">
+      <div class="section-head section-head-inline">
+        <span class="section-kicker">Kayıtlar</span>
+        <div class="section-title">
+          <h2>Oyunun içinden</h2>
+          <p>Kısa oyun içi kayıtlar; kartın üzerine gelince önizleme başlıyor, tıklayınca büyük açılıyor.</p>
+        </div>
+      </div>
+      <div class="video-grid">
+        <article class="video-card">
+          <button class="video-frame" type="button" data-video="video/cyberspine-oynanis.webm" data-poster="video/cyberspine-poster.jpg" data-title="CYBERSPINE oynanış" aria-label="CYBERSPINE oynanış videosunu oynat">
+            <video class="video-preview" src="video/cyberspine-oynanis.webm" poster="video/cyberspine-poster.jpg" muted loop playsinline preload="metadata"></video>
+            <span class="video-badge">CYBERSPINE</span>
+            <span class="video-play" aria-hidden="true"></span>
+          </button>
+          <div class="video-copy"><span class="card-index">ARENA TURU</span><h3>Kaç, topla, hayatta kal</h3><p>Daralan arena, botlar ve boss saldırısı; tek turda tempo</p></div>
+        </article>
+        <article class="video-card">
+          <button class="video-frame" type="button" data-video="video/ovo-oynanis.webm" data-poster="video/ovo-poster.jpg" data-title="OvO Classic oynanış" aria-label="OvO Classic oynanış videosunu oynat">
+            <video class="video-preview" src="video/ovo-oynanis.webm" poster="video/ovo-poster.jpg" muted loop playsinline preload="metadata"></video>
+            <span class="video-badge">OVO CLASSIC</span>
+            <span class="video-play" aria-hidden="true"></span>
+          </button>
+          <div class="video-copy"><span class="card-index">PARKUR KAYDI</span><h3>Koş, zıpla, tekrar dene</h3><p>Açılış bölümünden bir kayıt: duvar, boşluk ve doğru zamanlama</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section project-section" id="projects">
+      <div class="section-head section-head-inline">
+        <span class="section-kicker">Tıbbi Yazılım</span>
+        <div class="section-title">
+          <h2>Tıbbi Yazılım</h2>
+        </div>
+      </div>
+      <article class="project-row">
+        <div class="project-index" aria-hidden="true">GS</div>
+        <div class="project-copy">
+          <div class="project-title-row"><h3>GlucoSync</h3><span class="project-status">ÖN İZLEME</span></div>
+          <p>Libre 2 Plus sensöründen okunan değerleri tek ekranda toplayan kişisel bir takip arayüzü. Yerel bir Python sunucusu ve sade bir web ekranıyla çalışıyor.</p>
+          <p class="project-note">NFC ile anlık okuma için ayrı bir Android yardımcı uygulaması gerekiyor. Yalnızca kendi ölçümlerini görmek için yapıldı; tıbbi cihaz değil.</p>
+        </div>
+        <div class="project-meta"><span>YEREL ARAÇ</span><span>PYTHON + WEB</span><span>2026</span></div>
+      </article>
+    </section>
+
+    <section class="content-section devlog-section" id="devlog">
+      <div class="section-head">
+        <span class="section-kicker">Günlük</span>
+        <div class="section-title">
+          <h2>Neyi, neden<br>değiştirdim?</h2>
+          <p>Kısa notlar: yeni sürümler, düzeltmeler ve sıradaki işler</p>
+        </div>
+      </div>
+      <ol class="devlog-list">
+        <li class="devlog-entry">
+          <time datetime="2026-12-14">14 Aralık</time>
+          <div class="devlog-tag">YENİ</div>
+          <div class="devlog-copy"><h3>OvO için adım adım öğretici</h3><p>İlk açılışta kontrol rehberi geliyor, ardından pratik kartıyla hareket, zıplama ve eğilme oyunun içinde deneniyor. Rehber sonradan üst çubuktan tekrar açılabiliyor.</p></div>
+        </li>
+        <li class="devlog-entry">
+          <time datetime="2026-12-14">14 Aralık</time>
+          <div class="devlog-tag">TASARIM</div>
+          <div class="devlog-copy"><h3>Site baştan düzenlendi</h3><p>Daha az bölüm, daha net bir sıra. Oyunlar, kayıtlar ve günlük tek akışta; gereksiz vitrin kartları kaldırıldı.</p></div>
+        </li>
+        <li class="devlog-entry">
+          <time datetime="2026-11-30">30 Kasım</time>
+          <div class="devlog-tag">DÜZELTME</div>
+          <div class="devlog-copy"><h3>İki kişilik tuş çakışması giderildi</h3><p>Birinci oyuncu WASD ve Space, ikinci oyuncu HJKL ya da ok tuşları ve Shift kullanıyor. Menüdeki kısa açıklamalar da güncellendi.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="content-section about-section" id="about">
+      <div class="section-head section-head-inline">
+        <span class="section-kicker">Hakkında</span>
+        <div class="section-title"><h2>Merak ettiğim<br>şeyi yapıyorum</h2></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-quote">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <p>Bir şeyin nasıl çalıştığını okumakla yetinmiyorum; açıp kurcalıyorum. Oyunlarım da böyle başladı.</p>
+        </div>
+        <div class="about-copy developer-panel">
+          <div class="about-person">
+            <div class="developer-monogram" aria-hidden="true">TE</div>
+            <div><span class="developer-label">TAHA ENES SAYIN</span><p class="developer-role">Öğrenci, oyun geliştirici</p></div>
+          </div>
+          <p>Lise öğrencisiyim. Bilgisayar ve yazılım dünyasına ilgim, Scratch'te küçük projeler yaparak başladı. Şimdi Python, Pygame ve web teknolojileriyle daha büyük işler kurmaya çalışıyorum.</p>
+          <p>Buradaki oyunların hepsi kendi merakımdan çıktı. Sonraki hedefim bilgisayar mühendisliği ve daha uzun soluklu projeler.</p>
+          <div class="developer-tags"><span>Python</span><span>JavaScript</span><span>Pygame</span><span>Web</span></div>
+          <div class="feedback-card">
+            <div><span class="feedback-kicker">Bir not bırak</span><strong>Oyun hakkında ne düşünüyorsun?</strong><p>Hata, fikir ya da sadece bir merhaba; Instagram'dan yazabilirsin.</p></div>
+            <a class="instagram-link" href="https://www.instagram.com/tahaenes_1/" target="_blank" rel="noopener noreferrer" aria-label="Instagram'da tahaenes_1 hesabına git">@tahaenes_1</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div>
+        <span class="section-kicker">Arena</span>
+        <h2>Bir tur daha?</h2>
+        <p>Rekorunu geç. Ya da sadece arenaya bir kez daha bak.</p>
+      </div>
+      <button class="primary-button final-button" id="bottomPlay" type="button">CYBERSPINE'ı başlat</button>
+    </section>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">S</span><span>SAYIN LOGIC</span></a>
+      <p>Fikirden çalışan projeye / Taha Enes Sayın, 2026</p>
+      <nav class="footer-links" aria-label="Alt menü"><a href="#games">Oyunlar</a><a href="#devlog">Günlük</a><a href="#about">İletişim</a><a href="#top">Başa dön</a></nav>
+    </footer>
+  </main>
+
+  <section id="gameView" class="game-view hidden" aria-label="Oyun alanı">
+    <canvas id="game" aria-label="Oyun sahnesi"></canvas>
+
+    <section id="menu" class="overlay">
+      <div class="panel game-panel">
+        <header class="game-menu-head">
+          <div><span class="game-logo">CYBER<span>SPINE</span></span><span class="game-menu-kicker">HAYATTA KALMA ARENASI</span></div>
+          <span class="game-menu-badge">TARAYICI SÜRÜMÜ</span>
+        </header>
+        <p class="game-menu-lead">Arenada kal, büyü, hayatta kal. Ne kadar uzun kalırsan o kadar hızlı zorlaşır.</p>
+
+        <div class="mode-select" role="group" aria-label="Oyun modu">
+          <button class="mode-btn is-active" type="button" data-mode="solo" aria-pressed="true">TEK OYUNCU</button>
+          <button class="mode-btn" type="button" data-mode="duo" aria-pressed="false">İKİ KİŞİLİK</button>
+        </div>
+
+        <div class="rule-list" role="group" aria-label="Arena kuralları">
+          <button class="rule-toggle" id="toggleBots" type="button" aria-pressed="false">
+            <span class="rule-label"><b>BOTLARI KALDIR</b><small>Botlar: Açık</small></span>
+            <span class="rule-switch" aria-hidden="true"><i></i></span>
+          </button>
+          <button class="rule-toggle" id="toggleLasers" type="button" aria-pressed="false">
+            <span class="rule-label"><b>LAZERLERİ KALDIR</b><small>Lazerler: Açık</small></span>
+            <span class="rule-switch" aria-hidden="true"><i></i></span>
+          </button>
+          <button class="rule-toggle" id="toggleBosses" type="button" aria-pressed="false">
+            <span class="rule-label"><b>BOSSLARI KALDIR</b><small>Bosslar: Açık</small></span>
+            <span class="rule-switch" aria-hidden="true"><i></i></span>
+          </button>
+        </div>
+
+        <div class="name-row">
+          <label for="playerName">OYUNCU ADI</label>
+          <input id="playerName" type="text" maxlength="18" autocomplete="nickname" placeholder="Bir isim seç" value="">
+        </div>
+        <div class="p2-field hidden" id="p2Field">
+          <label for="player2Name">İKİNCİ OYUNCU</label>
+          <input id="player2Name" type="text" maxlength="18" autocomplete="off" placeholder="İkinci oyuncu" value="">
+        </div>
+
+        <p class="mode-hint" id="modeHint">Klavye ya da fareyle yön ver. DASH için SPACE veya SHIFT.</p>
+        <div class="menu-actions">
+          <button id="startBtn" type="button">OYUNA BAŞLA</button>
+          <button id="startTutorial" class="tutorial-launch" type="button">ÖĞRETİCİ MOD</button>
+        </div>
+        <div id="bestScore" class="record">EN YÜKSEK SKOR: Henüz kayıt yok</div>
+        <div id="achievementsBar" class="achievements-bar" aria-label="Başarımlar"></div>
+        <div class="game-help">Tek oyuncu: WASD, ok tuşları ya da fare; dash için Space veya Shift / Duraklat: P veya Esc<br>İki kişilik: birinci oyuncu WASD ve Space, ikinci oyuncu HJKL ya da ok tuşları ve Shift<br>Telefon: her oyuncuya ayrı joystick ve dash düğmesi</div>
+        <button id="backToSiteMenu" class="back-site-button" type="button">SİTEYE DÖN</button>
+      </div>
+    </section>
+
+    <section id="gameOver" class="overlay hidden">
+      <div class="panel game-panel gameover-panel">
+        <span class="eyebrow">TUR ÖZETİ</span>
+        <h2>OYUN BİTTİ</h2>
+        <p id="finalScore">Skor: 0</p>
+        <div id="newRecord" class="record"></div>
+        <div id="duelResult" class="duel-result hidden"></div>
+        <div id="duelNote" class="duel-note hidden"></div>
+        <button id="restartBtn" type="button">TEKRAR OYNA</button>
+        <button id="shareScoreBtn" class="secondary" type="button">SKORU PAYLAŞ / MEYDAN OKU</button>
+        <button id="menuBtn" class="secondary" type="button">OYUN MENÜSÜ</button>
+        <button id="backToSiteOver" class="back-site-button" type="button">SİTEYE DÖN</button>
+      </div>
+    </section>
+
+    <section id="pauseOverlay" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="pauseTitle">
+      <div class="panel game-panel pause-panel">
+        <span class="eyebrow">OYUN DURAKLATILDI</span>
+        <h2 id="pauseTitle">MOLA</h2>
+        <p class="subtitle">Hazır olduğunda kaldığın yerden devam et.</p>
+        <button id="resumeBtn" type="button">DEVAM ET</button>
+        <button id="pauseRestartBtn" class="secondary" type="button">TEKRAR BAŞLAT</button>
+        <button id="pauseMenuBtn" class="secondary" type="button">OYUN MENÜSÜ</button>
+        <button id="backToSitePause" class="back-site-button" type="button">SİTEYE DÖN</button>
+      </div>
+    </section>
+
+    <section id="tutorialCard" class="tutorial-card hidden" aria-labelledby="tutorialTitle" aria-describedby="tutorialText">
+      <span class="tutorial-kicker" id="tutorialKicker">ÖĞRETİCİ</span>
+      <h3 id="tutorialTitle" tabindex="-1">Hareket</h3>
+      <p id="tutorialText">WASD, ok tuşları, fare ya da joystick ile yön ver.</p>
+      <p class="tutorial-goal" id="tutorialGoal">Hedef: biraz uzaklaş</p>
+      <ol class="tutorial-steps" id="tutorialSteps" aria-label="Öğretici adımları"></ol>
+      <p class="sr-only" id="tutorialStatus" role="status" aria-live="polite"></p>
+      <div class="tutorial-track"><i id="tutorialBar"></i></div>
+      <div class="tutorial-actions">
+        <button id="tutorialPrimary" type="button">TÜMÜNÜ ATLA</button>
+        <button id="tutorialNext" type="button">ADIMI GEÇ</button>
+        <button id="tutorialExit" type="button">MENÜ</button>
+      </div>
+    </section>
+
+    <div id="mobileControls" class="mobile-controls" aria-label="Dokunmatik oyun kontrolleri">
+      <div class="joy joy-p1" id="joyP1" data-player="0" role="group" aria-label="Birinci oyuncu joystick">
+        <span class="joy-knob" aria-hidden="true"></span>
+      </div>
+      <button class="tc-dash dash-p1" type="button" id="mobileDash" data-player="0" aria-label="Birinci oyuncu dash">DASH</button>
+      <div class="joy joy-p2" id="joyP2" data-player="1" role="group" aria-label="İkinci oyuncu joystick">
+        <span class="joy-knob" aria-hidden="true"></span>
+      </div>
+      <button class="tc-dash dash-p2" type="button" id="mobileDash2" data-player="1" aria-label="İkinci oyuncu dash">DASH</button>
+    </div>
+    <button id="fullscreenButton" class="fullscreen-button hidden" type="button" aria-label="Tam ekranı aç" title="Tam ekran">TAM EKRAN</button>
+    <button id="soundToggle" class="sound-toggle" type="button" aria-pressed="false" aria-label="Sesi kapat" title="Sesi kapat">SES</button>
+    <div id="cheatDock" class="cheat-dock">
+      <button id="cheatToggle" class="cheat-toggle" type="button" aria-expanded="false" aria-controls="cheatPanel">HİLE</button>
+      <div id="cheatPanel" class="cheat-panel hidden" role="dialog" aria-label="Hile kodları">
+        <label for="cheatInput">HİLE KODU</label>
+        <div class="cheat-row">
+          <input id="cheatInput" type="text" inputmode="text" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="24" placeholder="kodu yaz">
+          <button id="cheatApply" type="button">UYGULA</button>
+        </div>
+        <p class="cheat-contact">Hile kodları için geliştiriciyle iletişime geçin.</p>
+        <p id="cheatHint" class="cheat-hint" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+    <button id="pauseBtn" class="pause-button" type="button" aria-label="Oyunu duraklat" title="Duraklat (P / Esc)">DURAKLAT</button>
+    <button id="exitGameBtn" class="exit-game-button" type="button" aria-label="Siteye dön"><span>ÇIKIŞ</span></button>
+
+    <section id="rotatePrompt" class="rotate-prompt" role="status" aria-live="polite">
+      <div class="rotate-card">
+        <div class="rotate-phone" aria-hidden="true"><span></span></div>
+        <p class="rotate-kicker">MOBİL MOD</p>
+        <h2>Telefonunu yatay çevir</h2>
+        <p>Oyun geniş ekran için tasarlandı. Yatay konumda arena, joystick ve DASH kontrolü rahatça yerleşir.</p>
+        <div class="rotate-hint">Yatay ekran bekleniyor</div>
+        <button id="rotateBackButton" class="rotate-back-button" type="button">SİTEYE DÖN</button>
+      </div>
+    </section>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <audio id="bgMusic" src="arkaplan.ogg" preload="auto" loop></audio>
+  </section>
+
+  <div id="videoModal" class="video-modal hidden" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="video-modal-inner">
+      <div class="video-modal-head">
+        <strong id="videoModalTitle">Oynanış</strong>
+        <button id="videoModalClose" type="button" aria-label="Videoyu kapat">Kapat</button>
+      </div>
+      <video id="videoPlayer" controls playsinline preload="none"></video>
+    </div>
+  </div>
+
+  <section id="ovoView" class="ovo-view hidden" aria-label="OvO Classic oyun alanı">
+    <header class="ovo-topbar">
+      <div class="ovo-brand"><span class="ovo-top-mark">OvO</span><span class="ovo-top-title">CLASSIC</span><span class="ovo-top-note">BÖLÜM SEÇ</span></div>
+      <div class="ovo-top-actions">
+        <button id="ovoTutorialBtn" type="button">ÖĞRETİCİ</button>
+        <a id="ovoExternal" href="ovo/player.html" target="_blank" rel="noopener noreferrer">AYRI SEKMEDE AÇ</a>
+        <button id="ovoFullscreen" type="button" aria-label="Tam ekranı aç">TAM EKRAN</button>
+        <button id="closeOvo" type="button" aria-label="Oyundan çık">KAPAT</button>
+      </div>
+    </header>
+    <div class="ovo-stage-wrap" id="ovoStageWrap">
+      <div class="ovo-stage-frame" id="ovoStageFrame"><iframe id="ovoFrame" title="OvO Classic oyun ekranı" allow="autoplay; fullscreen; gamepad; accelerometer; gyroscope" allowtransparency="true" loading="lazy"></iframe></div>
+      <p class="ovo-note"><span>JOYSTICK</span> sol altta. Sağa sola yürü, yukarı zıpla, aşağı eğil. <span>KLAVYE</span> yön tuşları veya WASD. <span>SES</span> oyuna bir kez tıkla.</p>
+    </div>
+
+    <div id="ovoTutorial" class="ovo-tutorial hidden" role="dialog" aria-modal="true" aria-labelledby="ovoTutTitle" aria-describedby="ovoTutText">
+      <div class="ovo-tutorial-card">
+        <aside class="ovo-tutorial-rail">
+          <span class="rail-caption">İLK ADIMLAR</span>
+          <ol id="ovoTutRail" aria-label="Öğretici adımları"></ol>
+          <span class="rail-note">İstediğin adıma dönebilirsin.</span>
+        </aside>
+        <div class="ovo-tutorial-main">
+          <span class="tutorial-kicker" id="ovoTutKicker">BAŞLANGIÇ</span>
+          <h2 id="ovoTutTitle" tabindex="-1">Önce hedefi gör.</h2>
+          <p id="ovoTutText">OvO kısa bölümlerden oluşan bir parkur oyunu. Her bölümde hedefe ulaşmaya çalışırsın.</p>
+          <div id="ovoTutVisual" class="ovo-tut-visual" aria-hidden="true"></div>
+          <p id="ovoTutGoal" class="ovo-tut-goal">Hedef: rehberi tamamla</p>
+          <p id="ovoTutLive" class="sr-only" role="status" aria-live="polite"></p>
+          <div class="tutorial-track" aria-hidden="true"><i id="ovoTutBar"></i></div>
+          <div class="tutorial-actions ovo-tutorial-actions">
+            <button id="ovoTutPrev" type="button">GERİ</button>
+            <button id="ovoTutSkip" type="button">ATLA</button>
+            <button id="ovoTutNext" type="button">DEVAM</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside id="ovoCoach" class="ovo-coach hidden" aria-label="OvO pratik rehberi">
+      <span class="coach-kicker">PRATİK MODU</span>
+      <h3 id="ovoCoachTitle">Oyuna gir</h3>
+      <p id="ovoCoachText">Ortadaki PLAY düğmesine tıkla, ardından kolay bir bölüm seç.</p>
+      <div class="coach-actions">
+        <button id="ovoCoachDone" type="button">YAPTIM</button>
+        <button id="ovoCoachClose" type="button" aria-label="Pratik rehberini kapat">KAPAT</button>
+      </div>
+    </aside>
+  </section>
+
+  <script src="game.js?v=studio-20261214-5"></script>
+</body>
+</html>

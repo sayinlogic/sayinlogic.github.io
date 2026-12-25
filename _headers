@@ -1,0 +1,19 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/style.css
+  Cache-Control: public, max-age=3600
+
+/game.js
+  Cache-Control: public, max-age=3600
+
+/arkaplan.ogg
+  Cache-Control: public, max-age=604800
+
+/ovo/player.html
+  Cache-Control: no-cache
+
+/video/*
+  Cache-Control: public, max-age=604800
