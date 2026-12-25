@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#f2efe6">
+  <title>Sayfa bulunamadı | Sayın Logic</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #f2efe6;
+      --ink: #141711;
+      --muted: #565b50;
+      --line: #d4cec0;
+      --acid: #c9f45f;
+      --forest: #173d2b;
+      --orange: #e85a32;
+      --sans: "DM Sans", Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px;
+    }
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: inherit;
+      text-decoration: none;
+      font-weight: 700;
+      letter-spacing: .08em;
+      font-size: 14px;
+    }
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      background: var(--ink);
+      color: var(--acid);
+      font-family: var(--serif);
+      font-size: 18px;
+      letter-spacing: 0;
+    }
+    .top-note {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .12em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+    main {
+      flex: 1;
+      display: grid;
+      align-content: center;
+      gap: 18px;
+      padding: 64px 0 72px;
+    }
+    .code {
+      font-family: var(--mono);
+      font-size: 12px;
+      letter-spacing: .16em;
+      color: var(--orange);
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      font-family: var(--serif);
+      font-weight: 400;
+      font-size: clamp(56px, 11vw, 132px);
+      line-height: .95;
+      letter-spacing: -.02em;
+    }
+    h1 em { font-style: italic; color: var(--forest); }
+    p.lead {
+      max-width: 46ch;
+      margin: 0;
+      color: var(--muted);
+      font-size: 17px;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 22px;
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: var(--acid);
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: background .18s ease, color .18s ease;
+    }
+    .btn:hover { background: var(--forest); border-color: var(--forest); }
+    .btn.ghost { background: transparent; color: var(--ink); }
+    .btn.ghost:hover { background: var(--ink); color: var(--acid); }
+    .btn:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
+    footer {
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: .1em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">S</span>SAYIN LOGIC</a>
+      <span class="top-note">Hata 404</span>
+    </header>
+    <main>
+      <span class="code">404 / Sayfa yok</span>
+      <h1>Aradığın sayfa<br><em>burada değil.</em></h1>
+      <p class="lead">Bağlantı taşınmış ya da hiç var olmamış olabilir. Ana sayfaya dönüp oyunlara bakabilirsin.</p>
+      <div class="actions">
+        <a class="btn" href="/">Ana sayfaya dön</a>
+        <a class="btn ghost" href="/#games">Oyunlara bak</a>
+      </div>
+    </main>
+    <footer>Sayın Logic / Taha Enes Sayın</footer>
+  </div>
+</body>
+</html>

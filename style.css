@@ -1160,6 +1160,7 @@ body.is-scrolled .site-header {
 }
 .footer-brand .brand-mark { width: 25px; height: 25px; font-size: 18px; box-shadow: 1px 1px 0 var(--ink); }
 .site-footer p { margin: 0; }
+.site-footer .footer-url { color: var(--ink); letter-spacing: .08em; }
 .footer-links { display: flex; gap: 16px; margin-left: auto; }
 .footer-links a { color: var(--muted); text-decoration: none; }
 .footer-links a:hover { color: var(--ink); }

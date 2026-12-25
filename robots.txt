@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tahaenes21.github.io/sayinlogic/sitemap.xml
+Sitemap: https://sayinlogic.github.io/sitemap.xml
